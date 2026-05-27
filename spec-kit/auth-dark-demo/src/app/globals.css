@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-border: #e2e8f0;
+  --input: #ffffff;
+  --input-border: #cbd5e1;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --error: #ef4444;
+  --button-text: #ffffff;
+}
+
+.dark {
+  --background: #0f172a;
+  --foreground: #f1f5f9;
+  --card: #1e293b;
+  --card-border: #334155;
+  --input: #1e293b;
+  --input-border: #475569;
+  --primary: #6366f1;
+  --primary-hover: #4f46e5;
+  --error: #ef4444;
+  --button-text: #ffffff;
+}
+
+body {
+  @apply bg-background text-foreground;
+}
